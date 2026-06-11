@@ -59,12 +59,6 @@ python main.py
 * csv
 * pathlib
 
-## What I Learned
 
-* How to read CSV files in Python
-* How to use `csv.DictReader`
-* How to write CSV files with `csv.DictWriter`
-* How to work with file paths using `pathlib`
-* How to generate a simple CSV report
 
 
